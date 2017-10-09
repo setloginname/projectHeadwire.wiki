@@ -1,5 +1,3 @@
-**First steps**
-
 Selenium  
 Libraries
 Recorder  
